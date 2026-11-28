@@ -1,0 +1,13 @@
+{
+  "python": "3.13.0 (tags/v3.13.0:60403a5, Oct  7 2024, 09:38:07) [MSC v.1941 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 141 Stepping 1, GenuineIntel",
+  "machine": "AMD64",
+  "logical_cpu_count": 16,
+  "numpy": "2.2.4",
+  "scipy": "1.15.2",
+  "matplotlib": "3.10.1",
+  "runtime_clock": "time.perf_counter",
+  "timing_repeats": 20,
+  "runtime_std_definition": "sample standard deviation (ddof=1)"
+}

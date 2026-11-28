@@ -1,0 +1,26 @@
+point,function,algorithm,initial_x,initial_y,final_x,final_y,final_objective,iterations,function_evaluations,gradient_evaluations,solver_success,target_met_1e-8,solver_status,solver_message,history_objective_evaluations,history_gradient_evaluations
+P1,Himmelblau,GD,-1.5,1.5,-2.805118086020262,3.131312529399805,5.041423909085708e-15,13,90,14,True,True,0,Gradient tolerance reached,0,0
+P1,Himmelblau,Adam,-1.5,1.5,-2.8051180862798577,3.1313125058438254,6.194843338874875e-15,4658,4659,4659,True,True,0,Gradient tolerance reached,0,0
+P1,Himmelblau,CG,-1.5,1.5,-2.8051180867420973,3.1313125181631083,1.7246291946309093e-18,7,17,17,True,True,0,Optimization terminated successfully.,8,8
+P1,Himmelblau,BFGS,-1.5,1.5,-2.805118086808347,3.131312518346556,1.0657505950588943e-18,10,13,13,True,True,0,Optimization terminated successfully.,11,11
+P1,Himmelblau,Nelder-Mead,-1.5,1.5,-2.8051180854122775,3.131312516545349,1.905890365716034e-16,72,136,,True,True,0,Optimization terminated successfully.,73,0
+P2,Himmelblau,GD,0.0,0.0,2.999999997708355,1.9999999951379348,8.19027635799497e-16,25,165,26,True,True,0,Gradient tolerance reached,0,0
+P2,Himmelblau,Adam,0.0,0.0,2.9999999818639673,2.0000000308498738,1.715914406752005e-14,6736,6737,6737,True,True,0,Gradient tolerance reached,0,0
+P2,Himmelblau,CG,0.0,0.0,2.9999999950580833,2.00000001293668,2.4700747788608125e-15,10,24,24,True,True,0,Optimization terminated successfully.,11,11
+P2,Himmelblau,BFGS,0.0,0.0,2.9999999998537756,1.999999999471628,7.082343890096846e-18,11,17,17,True,True,0,Optimization terminated successfully.,12,12
+P2,Himmelblau,Nelder-Mead,0.0,0.0,2.9999999987175707,1.9999999980568846,1.7487615019285687e-16,110,214,,True,True,0,Optimization terminated successfully.,111,0
+P3,Himmelblau,GD,2.0,2.0,2.999999988148863,2.000000010544507,4.5875142414019655e-15,22,149,23,True,True,0,Gradient tolerance reached,0,0
+P3,Himmelblau,Adam,2.0,2.0,2.999999982480965,2.0000000157409286,1.0052802416129614e-14,3775,3776,3776,True,True,0,Gradient tolerance reached,0,0
+P3,Himmelblau,CG,2.0,2.0,3.0000000052327707,1.9999999878533412,2.250118726276907e-15,8,16,16,True,True,0,Optimization terminated successfully.,9,9
+P3,Himmelblau,BFGS,2.0,2.0,3.00000000038844,2.000000000037175,5.89506447872511e-18,8,10,10,True,True,0,Optimization terminated successfully.,9,9
+P3,Himmelblau,Nelder-Mead,2.0,2.0,3.0000000021551134,2.000000000161778,1.792649446910422e-16,63,123,,True,True,0,Optimization terminated successfully.,64,0
+P4,Himmelblau,GD,-3.0,-1.0,-3.7793102525615914,-3.283185991018575,3.571213817349153e-17,14,104,15,True,True,0,Gradient tolerance reached,0,0
+P4,Himmelblau,Adam,-3.0,-1.0,-3.7793102502424385,-3.2831859790804594,6.062923077862533e-15,5174,5175,5175,True,True,0,Gradient tolerance reached,0,0
+P4,Himmelblau,CG,-3.0,-1.0,-3.779310249052599,-3.2831859907983834,1.0383802835595827e-15,9,20,20,True,True,0,Optimization terminated successfully.,10,10
+P4,Himmelblau,BFGS,-3.0,-1.0,-3.7793102548694355,-3.2831859889385835,4.714180543981422e-16,7,11,11,True,True,0,Optimization terminated successfully.,8,8
+P4,Himmelblau,Nelder-Mead,-3.0,-1.0,-3.7793102592227417,-3.2831859936043872,1.8403504403774746e-15,70,134,,True,True,0,Optimization terminated successfully.,71,0
+P5,Himmelblau,GD,0.75,-2.6,3.5844283327676965,-1.8481265276293977,3.038047891903037e-15,45,312,46,True,True,0,Gradient tolerance reached,0,0
+P5,Himmelblau,Adam,0.75,-2.6,3.5844283305887603,-1.8481265232255961,4.924116591021567e-15,5943,5944,5944,True,True,0,Gradient tolerance reached,0,0
+P5,Himmelblau,CG,0.75,-2.6,3.5844283403304473,-1.8481265269643952,1.0123373110610722e-25,9,27,23,True,True,0,Optimization terminated successfully.,10,10
+P5,Himmelblau,BFGS,0.75,-2.6,3.5844283427135952,-1.848126525740047,3.3979057208543884e-16,9,15,15,True,True,0,Optimization terminated successfully.,10,10
+P5,Himmelblau,Nelder-Mead,0.75,-2.6,2.9999999990061825,2.0000000018997968,6.013974733858316e-17,120,227,,True,True,0,Optimization terminated successfully.,121,0

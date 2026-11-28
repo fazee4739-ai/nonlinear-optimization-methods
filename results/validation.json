@@ -1,0 +1,31 @@
+{
+  "gradients": {
+    "Rosenbrock": {
+      "maximum_absolute_error": 2.2444027081292006e-08,
+      "points_tested": 3,
+      "finite_difference_step": 1e-06
+    },
+    "Himmelblau": {
+      "maximum_absolute_error": 2.7122950996272266e-08,
+      "points_tested": 3,
+      "finite_difference_step": 1e-06
+    }
+  },
+  "known_minima": {
+    "Rosenbrock": {
+      "objective_values": [
+        0.0
+      ],
+      "maximum_objective": 0.0
+    },
+    "Himmelblau": {
+      "objective_values": [
+        0.0,
+        7.888609052210118e-31,
+        1.9721522630525295e-29,
+        1.5777218104420236e-29
+      ],
+      "maximum_objective": 1.9721522630525295e-29
+    }
+  }
+}
